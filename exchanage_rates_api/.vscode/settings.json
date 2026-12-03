@@ -2,5 +2,11 @@
 {
     "ballerina.isBI": true,
     "ballerina.enableRunFast": true,
-    "redhat.telemetry.enabled": false
+    "redhat.telemetry.enabled": false,
+    "ballerina.copilot.mcp": {
+        "disabledServers": [
+            "workspace:wso2-integration-platform"
+        ],
+        "enabledServers": []
+    }
 }

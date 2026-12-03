@@ -1,0 +1,20 @@
+# Ballerina build artifacts
+target/
+*.jar
+*.war
+*.balo
+
+# Local configuration (contains secrets) - never commit actual values
+Config.toml
+tests/Config.toml
+
+# Editor / IDE
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

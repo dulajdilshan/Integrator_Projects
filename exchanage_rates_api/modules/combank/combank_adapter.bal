@@ -15,6 +15,17 @@ final map<string|string[]> & readonly browserHeaders = {
 };
 
 # One row of Commercial Bank's exchange-rates response.
+#
+# + excode - ISO currency code
+# + description - human readable currency name
+# + currency_buying_rate - notes buying rate
+# + currency_selling_rate - notes selling rate
+# + cheque_buying_rate - cheque buying rate
+# + cheque_selling_rate - cheque selling rate
+# + telegraphic_transfers_buying_rate - TT buying rate
+# + telegraphic_transfers_selling_rate - TT selling rate
+# + sync_at - date this entry was synced
+# + updated_at - timestamp this entry was last updated
 type CombankRateEntry record {
     string excode;
     string description?;

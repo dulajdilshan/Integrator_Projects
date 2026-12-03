@@ -15,6 +15,12 @@ final map<string|string[]> & readonly browserHeaders = {
 };
 
 # One row of HNB's rates JSON response.
+#
+# + currency - human readable currency name
+# + currencyCode - ISO currency code
+# + buyingRate - TT buying rate
+# + sellingRate - TT selling rate
+# + displayOrder - display order used by HNB's website
 type HnbRateEntry record {
     string currency;
     string currencyCode;
@@ -24,6 +30,8 @@ type HnbRateEntry record {
 };
 
 # One row of HNB's last-update-date JSON response.
+#
+# + lastUpdatedDate - the date HNB last updated its published rates
 type HnbLastUpdateEntry record {
     string lastUpdatedDate?;
 };

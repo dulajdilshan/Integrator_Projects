@@ -20,6 +20,13 @@ final map<string|string[]> & readonly browserHeaders = {
 };
 
 # One row of Sampath's exchange-rates response (values are strings).
+#
+# + CurrCode - ISO currency code
+# + CurrName - human readable currency name
+# + TTBUY - telegraphic transfer buying rate
+# + ODBUY - draft/traveller's cheque encashment buying rate
+# + TTSEL - telegraphic transfer selling rate
+# + RateWEF - timestamp from which this rate is effective
 type SampathExchangeRateEntry record {
     string CurrCode;
     string CurrName?;
@@ -29,12 +36,21 @@ type SampathExchangeRateEntry record {
     string RateWEF?;
 };
 
+# Envelope for Sampath's exchange-rates endpoint response.
+#
+# + success - whether the request succeeded
+# + data - the list of per-currency rate entries
 type SampathExchangeRatesResponse record {
     boolean success?;
     SampathExchangeRateEntry[] data?;
 };
 
 # One row of Sampath's currency-rates response (notes buying rate).
+#
+# + CurrCode - ISO currency code
+# + CurName - human readable currency name
+# + ByOVC - currency-notes buying rate
+# + RateWEF - timestamp from which this rate is effective
 type SampathCurrencyRateEntry record {
     string CurrCode;
     string CurName?;
@@ -42,6 +58,9 @@ type SampathCurrencyRateEntry record {
     string RateWEF?;
 };
 
+# Envelope for Sampath's currency-rates endpoint response.
+#
+# + data - the list of per-currency notes-rate entries
 type SampathCurrencyRatesResponse record {
     SampathCurrencyRateEntry[] data?;
 };
