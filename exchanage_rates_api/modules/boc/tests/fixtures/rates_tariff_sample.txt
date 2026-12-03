@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Rates & Tariffs | BOC</title></head>
+<body>
+<div class="content">
+<h3>Currency Exchange Rates</h3>
+<table class="table exchange-rates-table">
+<thead>
+<tr>
+<th rowspan="2">Exchange Rates</th>
+<th colspan="2"><strong>Exchange Rates:</strong> : currency per unit of foreign currency as at: <strong>03.12.2026 04:50:04 AM</strong></th>
+<th colspan="2">Drafts</th>
+<th colspan="2">Telegraphic/PFCA/ BFCA Transfers</th>
+</tr>
+<tr>
+<th>Currency</th>
+<th>Buying Rate</th>
+<th>Selling Rate</th>
+<th>Buying Rate</th>
+<th>Selling Rate</th>
+<th>Buying Rate</th>
+<th>Selling Rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="aed.png" alt="UAE DIRHAM flag"/> AED</td>
+<td>82.0858</td>
+<td>95.4771</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td><img src="usd.png" alt="US DOLLAR flag"/> USD</td>
+<td>328.5000</td>
+<td>337.5000</td>
+<td>328.1000</td>
+<td>337.5000</td>
+<td>328.5000</td>
+<td>337.5000</td>
+</tr>
+<tr>
+<td><img src="jpy.png" alt="JAPANESE YEN flag"/> JPY</td>
+<td>1.9997</td>
+<td>2.1138</td>
+<td>2.0170</td>
+<td>2.1138</td>
+<td>2.0306</td>
+<td>2.1138</td>
+</tr>
+<tr>
+<td><img src="zar.png" alt="SOUTH AFRICAN RAND flag"/> ZAR</td>
+<td>-</td>
+<td>-</td>
+<td>18.5945</td>
+<td>19.5305</td>
+<td>18.6213</td>
+<td>19.5305</td>
+</tr>
+</tbody>
+</table>
+</div>
+</body>
+</html>
